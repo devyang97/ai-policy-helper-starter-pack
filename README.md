@@ -229,7 +229,7 @@ Deterministic responses for development and testing.
 ### OpenRouter (GPT-4o-mini)
 ```env
 LLM_PROVIDER=openrouter
-OPENROUTER_API_KEY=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
+OPENROUTER_API_KEY=your_openrouter_api_key_here
 LLM_MODEL=openai/gpt-4o-mini
 ```
 
